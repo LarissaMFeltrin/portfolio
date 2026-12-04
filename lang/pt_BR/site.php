@@ -20,11 +20,11 @@ return [
     ],
 
     'inicio' => [
-        'sobretitulo' => 'Desenvolvedora Full Stack · PHP / Laravel',
-        'titulo' => 'Olá, eu sou a Larissa. Desenvolvo :destaque.',
-        'titulo_destaque' => 'sistemas que rodam em produção',
-        'texto' => 'Sistemas de gestão em PHP (Laravel e Yii2), MySQL e Angular, com integrações bancárias, nota fiscal de serviço e WhatsApp. Cuido do banco de dados até o servidor no ar.',
-        'local' => 'Maringá – PR · presencial, híbrido ou remoto',
+        'sobretitulo' => 'Desenvolvedora Full Stack · PHP / Laravel · PJ',
+        'titulo' => 'Sistemas Laravel de ponta a ponta, :destaque.',
+        'titulo_destaque' => 'do banco de dados ao servidor no ar',
+        'texto' => 'Back-end, front-end e integrações com bancos, NFS-e, WhatsApp e IA, com deploy em servidor Linux. Trabalho como PJ, com autonomia: em projeto fechado, por alocação ou reforçando o seu time.',
+        'local' => 'Remoto para todo o Brasil · Maringá – PR',
         'ver_projetos' => 'Ver projetos',
         'numeros' => [
             ['valor' => '3+ anos', 'texto' => 'em sistemas SaaS de gestão, entre suporte e desenvolvimento'],
@@ -43,7 +43,7 @@ return [
         ],
         'info' => [
             'Localização' => 'Maringá – PR',
-            'Modelo de trabalho' => 'Presencial, híbrido ou remoto',
+            'Modelo de trabalho' => 'PJ · remoto (presencial em Maringá)',
             'Formação' => 'Tecnólogo em Análise e Desenvolvimento de Sistemas (2024)',
             'Inglês' => 'Intermediário · leitura técnica e documentação',
         ],
@@ -94,7 +94,7 @@ return [
     'contato' => [
         'sobretitulo' => 'Contato',
         'titulo' => 'Vamos conversar?',
-        'texto' => 'Estou aberta a vagas de desenvolvedora PHP/Laravel, back-end ou full stack, júnior ou pleno.',
+        'texto' => 'Disponível para contratos PJ em PHP/Laravel, back-end ou full stack: projeto fechado, alocação ou manutenção de sistema. Me conte o que você precisa.',
         'email' => 'E-mail',
         'form' => [
             'nome' => 'Seu nome',

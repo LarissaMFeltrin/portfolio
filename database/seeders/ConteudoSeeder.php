@@ -99,6 +99,37 @@ class ConteudoSeeder extends Seeder
                 'tecnologias' => ['Laravel 13', 'Filament 5', 'Livewire', 'MySQL', 'Multi-tenancy', 'PWA', 'PHPUnit'],
             ],
             [
+                'slug' => 'kalendo',
+                'nome' => ['pt_BR' => 'Kalendo', 'en' => 'Kalendo'],
+                'situacao' => SituacaoProjeto::Desenvolvimento,
+                'origem' => OrigemProjeto::Proprio,
+                'organizacao' => null,
+                'cliente' => null,
+                'resumo' => [
+                    'pt_BR' => 'SaaS de agendamento com atendimento por WhatsApp e IA para negócios de horário marcado: salão, barbearia, clínica, odontologia, pet shop. O cliente manda uma mensagem e sai com o horário marcado, a qualquer hora, sem esperar alguém responder. Pilotos com um salão e um consultório odontológico em preparação.',
+                    'en' => 'A scheduling SaaS with WhatsApp and AI customer service for appointment-based businesses: hair salons, barbershops, clinics, dentists, pet shops. The customer sends a message and leaves with a booked slot, at any time, without waiting for someone to reply. Pilots with a salon and a dental office are being prepared.',
+                ],
+                'destaques' => [
+                    'pt_BR' => [
+                        'Agenda com profissionais, serviços, bloqueios, encaixe e arrastar para remarcar; as mesmas regras de horário valem para o painel, o bot, a IA e a página pública',
+                        'Assistente de IA no WhatsApp que consulta, marca, remarca e cancela horários: a IA só pede ações, e o sistema confere cada uma antes de executar',
+                        'Multiempresa com um banco de dados por empresa e permissões ajustáveis pessoa a pessoa',
+                        'Página pública de agendamento, lembretes de confirmação e lista de espera que oferece a vaga pelo WhatsApp quando alguém cancela',
+                        'Google Agenda sincronizado nos dois sentidos (OAuth) e transcrição de áudio com faster-whisper em serviço próprio',
+                        'Campanhas com limite de envio por número, relatórios, app instalável (PWA) com notificações push e testes automatizados com Pest',
+                    ],
+                    'en' => [
+                        'Calendar with staff, services, time blocks, squeeze-ins and drag-to-reschedule; the same booking rules apply to the panel, the bot, the AI and the public page',
+                        'AI assistant on WhatsApp that checks, books, reschedules and cancels appointments: the AI only requests actions, and the system validates each one before running it',
+                        'Multi-company, with a separate database per company and per-person permissions',
+                        'Public booking page, confirmation reminders and a waiting list that offers freed slots over WhatsApp when someone cancels',
+                        'Two-way Google Calendar sync (OAuth) and audio transcription with faster-whisper in a self-hosted service',
+                        'Campaigns with per-number sending limits, reports, an installable app (PWA) with push notifications and automated tests with Pest',
+                    ],
+                ],
+                'tecnologias' => ['Laravel 12', 'React 19', 'TypeScript', 'Inertia', 'Tailwind', 'MariaDB', 'Evolution API', 'LLMs', 'Pest'],
+            ],
+            [
                 'slug' => 'wppmanager',
                 'nome' => ['pt_BR' => 'WppManager', 'en' => 'WppManager'],
                 'situacao' => SituacaoProjeto::Producao,

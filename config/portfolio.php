@@ -29,11 +29,11 @@ return [
      */
     'habilidades' => [
         'backend' => ['PHP', 'Laravel', 'Yii2', 'Eloquent', 'Filament', 'Livewire', 'MVC'],
-        'frontend' => ['Angular', 'JavaScript', 'HTML5', 'CSS3', 'Bootstrap', 'AdminLTE', 'Blade'],
-        'integracoes' => ['REST', 'SOAP', 'Webhooks', 'APIs bancárias', 'CNAB', 'NFS-e', 'WhatsApp Cloud API', 'Evolution API'],
+        'frontend' => ['React', 'TypeScript', 'Inertia', 'Angular', 'JavaScript', 'HTML5', 'CSS3', 'Tailwind', 'Bootstrap', 'AdminLTE', 'Blade'],
+        'integracoes' => ['REST', 'SOAP', 'Webhooks', 'APIs bancárias', 'CNAB', 'NFS-e', 'WhatsApp Cloud API', 'Evolution API', 'Google Calendar API', 'LLMs'],
         'banco' => ['MySQL', 'MariaDB', 'SQL', 'Migrations'],
         'servidor' => ['Linux', 'Nginx', 'Cron', 'SSL', 'Backup'],
-        'ferramentas' => ['Git', 'GitHub', 'GitLab', 'PHPUnit', 'JasperReports'],
+        'ferramentas' => ['Git', 'GitHub', 'GitLab', 'PHPUnit', 'Pest', 'JasperReports'],
     ],
 
 ];

@@ -20,11 +20,11 @@ return [
     ],
 
     'inicio' => [
-        'sobretitulo' => 'Full Stack Developer · PHP / Laravel',
-        'titulo' => "Hi, I'm Larissa. I build :destaque.",
-        'titulo_destaque' => 'systems that run in production',
-        'texto' => 'Business management systems in PHP (Laravel and Yii2), MySQL and Angular, with banking, service invoice and WhatsApp integrations. I take care of everything from the database to the live server.',
-        'local' => 'Maringá, Brazil · on-site, hybrid or remote',
+        'sobretitulo' => 'Full Stack Developer · PHP / Laravel · Contractor',
+        'titulo' => 'End-to-end Laravel systems, :destaque.',
+        'titulo_destaque' => 'from the database to the live server',
+        'texto' => 'Back-end, front-end and integrations with banks, service invoices, WhatsApp and AI, deployed on Linux servers. I work as an independent contractor, autonomously: fixed-scope projects, staff augmentation or extra hands for your team.',
+        'local' => 'Remote · based in Maringá, Brazil',
         'ver_projetos' => 'See projects',
         'numeros' => [
             ['valor' => '3+ years', 'texto' => 'working with SaaS business software, in support and development'],
@@ -43,7 +43,7 @@ return [
         ],
         'info' => [
             'Location' => 'Maringá, Paraná, Brazil',
-            'Work model' => 'On-site, hybrid or remote',
+            'Work model' => 'Contractor · remote',
             'Education' => 'Associate degree in Systems Analysis and Development (2024)',
             'Languages' => 'Portuguese (native) · English (intermediate, technical reading)',
         ],
@@ -94,7 +94,7 @@ return [
     'contato' => [
         'sobretitulo' => 'Contact',
         'titulo' => "Let's talk?",
-        'texto' => "I'm open to PHP/Laravel, back-end or full stack developer roles, junior or mid-level.",
+        'texto' => 'Available for contract work in PHP/Laravel, back-end or full stack: fixed-scope projects, staff augmentation or system maintenance. Tell me what you need.',
         'email' => 'Email',
         'form' => [
             'nome' => 'Your name',
